@@ -17,3 +17,7 @@ native/resources/*.exe
 native/binaries/*.exe
 data/
 .env
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
